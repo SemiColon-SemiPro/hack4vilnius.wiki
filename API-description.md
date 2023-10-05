@@ -1,4 +1,3 @@
-# API description
 ## Status
 <table>
   <thead>
