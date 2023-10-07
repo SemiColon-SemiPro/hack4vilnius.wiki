@@ -101,7 +101,7 @@
       <td>Ex public servants (teachers, doctors, veterans)</td>
     </tr>
     <tr>
-      <td>Social support not received*</td>
+      <td>Social support not received</td>
       <td></td>    
       <td>5%</td>
       <td>Already receiving other social subsidies</td>
