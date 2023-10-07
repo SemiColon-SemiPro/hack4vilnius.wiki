@@ -1,12 +1,13 @@
-### List of criteria
+## List of criteria
 
-#### Disability level (average) 
+### 1. Disability level (average) 
 1. Low: up to 33%
 2. Medium: up to 66%
 3. High: up to 99% 
+
 [LT Law reference](https://ndnt.lrv.lt/en/disability-level-assessment)
 
-#### Income (average of household)
+### 2. Income (average of household)
 It cannot be above: 
 
 ![Socialinis-bustas-su-pervirsiais](https://github.com/SemiColon-SemiPro/hack4vilnius/assets/104051992/de46ff5a-d172-4787-a060-c4bf0d98eae3)
@@ -16,29 +17,31 @@ Three tiers:
 - Middle
 - Higher
 
-#### Number of elderly dependent in the family (people > 65)
+### 3. Number of elderly dependent in the family (people > 65)
 
-#### Number of minors dependent in the family (people < 18)
+### 4. Number of minors dependent in the family (people < 18)
 1. < 3 
 2. 3 - 5
 3. > 5
 
-#### Young family (families with people under 35, formed less than 3 years ago)
+### 5. Young family (families with people under 35, formed less than 3 years ago)
 
-#### Time in queue
+### 6. Time in queue
 
-#### Current place of living
+### 7. Current place of living
 
 1. Social shelter
 2. Owned property mq < 10m2/person
 
-#### Ex public servants (teachers, doctors, veterans)
+### 8. Ex public servants (teachers, doctors, veterans)
 
-#### Already receiving other social subsidies
+### 9. Already receiving other social subsidies
 
-#### Single parents family
+### 10. Single parents family
 
-### References:
+***
+
+## References:
 The applicant should:
 
 - be Lithuanian, or EU citizen and non-EU citizen with a valid permanent residence permit, or temporary based on family or work needs.
