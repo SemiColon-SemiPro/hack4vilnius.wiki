@@ -95,22 +95,22 @@
       <td>Description</td>
     </tr>
     <tr>
-      <td>Ex public servants</td>
+      <td>Ex public servants*</td>
       <td></td>    
       <td>8%</td>
       <td>Ex public servants (teachers, doctors, veterans)</td>
     </tr>
     <tr>
-      <td>Social support not received</td>
+      <td>Social support not received*</td>
       <td></td>    
       <td>5%</td>
       <td>Already receiving other social subsidies</td>
     </tr>
     <tr>
-      <td>Single parents family</td>
+      <td>Single parents family*</td>
       <td></td>    
       <td>5%</td>
-      <td>Families with one parent</td>
+      <td>Families with one parent*</td>
     </tr>
     <tr>
       <td></td>
