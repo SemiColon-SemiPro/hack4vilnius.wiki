@@ -14,9 +14,10 @@
       <td>Disability level</td>
       <td>
         <table>
+          <tr><td>None</td><td>0%</td></tr>
           <tr><td>Low</td><td>5%</td></tr>
-          <tr><td>Medium</td><td>5%</td></tr>
-          <tr><td>High</td><td>5%</td></tr>
+          <tr><td>Medium</td><td>10%</td></tr>
+          <tr><td>High</td><td>15%</td></tr>
         </table>
       </td>    
       <td>15%</td>
@@ -26,9 +27,9 @@
       <td>Income</td>
       <td>
         <table>
-          <tr><td>Low</td><td>7.2%</td></tr>
-          <tr><td>Medium</td><td>6.8%</td></tr>
-          <tr><td>High</td><td>6%</td></tr>
+          <tr><td>Low</td><td>20%</td></tr>
+          <tr><td>Medium</td><td>15%</td></tr>
+          <tr><td>High</td><td>10%</td></tr>
         </table>
       </td>    
       <td>20%</td>
@@ -38,9 +39,10 @@
       <td>Number of elderly dependent in the family</td>
       <td>
         <table>
+          <tr><td>None</td><td>0%</td></tr>
           <tr><td>1<td>3.3%</td></td></tr>
-          <tr><td>2-3<td>3.3%</td></td></tr>
-          <tr><td>>3<td>3.4%</td></td></tr>
+          <tr><td>2-3<td>6.6%</td></td></tr>
+          <tr><td>>3<td>10%</td></td></tr>
         </table>
       </td>    
       <td>10%</td>
@@ -50,9 +52,10 @@
       <td>Number of minor dependent in the family</td>
       <td>
         <table>
-          <tr><td><3<td>3.3%</td></td></tr>
-          <tr><td>3-5<td>3.3%</td></td></tr>
-          <tr><td>>5<td>3.4%</td></td></tr>
+          <tr><td>None</td><td>0%</td></tr>
+          <tr><td><2<td>3.3%</td></td></tr>
+          <tr><td>2-5<td>6.6%</td></td></tr>
+          <tr><td>>5<td>10%</td></td></tr>
         </table>
       </td>    
       <td>10%</td>
@@ -70,9 +73,9 @@
         <table>
           <tr><td><3 months<td>0%</td></td></tr>
           <tr><td><6 months<td>2.5%</td></td></tr>
-          <tr><td><9 months<td>2.5%</td></td></tr>
-          <tr><td><12 months<td>2.5%</td></td></tr>
-          <tr><td>>12 months<td>2.5%</td></td></tr>
+          <tr><td><9 months<td>5%</td></td></tr>
+          <tr><td><12 months<td>7.5%</td></td></tr>
+          <tr><td>>12 months<td>10%</td></td></tr>
         </table>
       </td>     
       <td>10%</td>
