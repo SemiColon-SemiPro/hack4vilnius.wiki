@@ -1,5 +1,45 @@
-### Criteria:
+### List of criteria
+
+#### Disability level (average) 
+1. Low: up to 33%
+2. Medium: up to 66%
+3. High: up to 99% 
+
+#### Income (average of household)
+It cannot be above: 
+
+![Socialinis-bustas-su-pervirsiais](https://github.com/SemiColon-SemiPro/hack4vilnius/assets/104051992/de46ff5a-d172-4787-a060-c4bf0d98eae3)
+
+Three tiers: 
+- Lower
+- Middle
+- Higher
+
+#### Number of elderly dependent in the family (people > 65)
+
+#### Number of minors dependent in the family (people < 18)
+1. < 3 
+2. 3 - 5
+3. > 5
+
+#### Young family (families with people under 35, formed less than 3 years ago)
+
+#### Time in queue
+
+#### Current place of living
+
+1. Social shelter
+2. Owned property mq < 10m2/person
+
+#### Ex public servants (teachers, doctors, veterans)
+
+#### Already receiving other social subsidies
+
+#### Single parents family
+
+### References:
 The applicant should:
+
 - be Lithuanian, or EU citizen and non-EU citizen with a valid permanent residence permit, or temporary based on family or work needs.
 - not own other houses, or own a place which is not adequate for the needs of the family.
 - not own rights of use and property on another social house.
@@ -9,6 +49,7 @@ The applicant should:
 - not go above a certain income, which varies depending on the number of family members.
 
 ### Priorities:
+
 - people living in temporary shelters (public dormitories, or others which are usually overly crowded).
 - persons separated, divorced, widower, widow with children below 18, who have been supported by social centers at least in the last 6 months.
 - people with disabilities, with reduced working power for at least 66%, who have been supported by social centers at least in the last 6 months.
@@ -16,7 +57,7 @@ The applicant should:
 - families where there are people with disability level above 66%, or disable minors who need continuous assistance, or who are not able to go around on their own.
 - families with elderly over 65 years of age, people who are 100% unable to work, of families with more than 3 children.
 - families with people under 35, formed less than 3 years ago.
-- single parents with one child.
+- single parents with one child
 - families living in the same house with other families.
 - families living in houses without higiene services.
 - families without a house because they have been evicted, or because the term to have a social house has expired.
@@ -41,5 +82,3 @@ The applicant should:
 - unmarried partners
 - parents
 - children
-
-
