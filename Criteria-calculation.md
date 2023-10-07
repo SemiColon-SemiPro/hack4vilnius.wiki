@@ -23,7 +23,8 @@ The applicant should:
 - families for which the rent cost is higher than a third of their income.
 - families for which the rent cost is higher than a sixth of their income.
 - whoever does not have a yearly income higher than minimum pension.
-- families with a single adult person, who are living in inadequate houses.
+- families with a single adult person, who are living in inadequate 
+- people who are homeless as a result domestic abuse
 
 
 ### In case of same score:
@@ -40,3 +41,5 @@ The applicant should:
 - unmarried partners
 - parents
 - children
+
+
