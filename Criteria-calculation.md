@@ -1,43 +1,122 @@
 ## List of criteria
 
-### 1. Disability level (average) 
-1. Low: up to 33%
-2. Medium: up to 66%
-3. High: up to 99% 
-
-[LT Law reference](https://ndnt.lrv.lt/en/disability-level-assessment)
-
-### 2. Income (average of household)
-It cannot be above: 
-
-![Socialinis-bustas-su-pervirsiais](https://github.com/SemiColon-SemiPro/hack4vilnius/assets/104051992/de46ff5a-d172-4787-a060-c4bf0d98eae3)
-
-Three tiers: 
-- Lower
-- Middle
-- Higher
-
-### 3. Number of elderly dependent in the family (people > 65)
-
-### 4. Number of minors dependent in the family (people < 18)
-1. < 3 
-2. 3 - 5
-3. > 5
-
-### 5. Young family (families with people under 35, formed less than 3 years ago)
-
-### 6. Time in queue
-
-### 7. Current place of living
-
-1. Social shelter
-2. Owned property mq < 10m2/person
-
-### 8. Ex public servants (teachers, doctors, veterans)
-
-### 9. Already receiving other social subsidies
-
-### 10. Single parents family
+<table>
+  <thead>
+    <tr>
+      <th>Criterium</th>
+      <th>Sub-criteria</th>
+      <th>Overall weight</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Disability level</td>
+      <td>
+        <table>
+          <tr><td>Low</td><td>5%</td></tr>
+          <tr><td>Medium</td><td>5%</td></tr>
+          <tr><td>High</td><td>5%</td></tr>
+        </table>
+      </td>    
+      <td>15%</td>
+      <td>Average disability level of the household. [Calculation reference](https://ndnt.lrv.lt/en/disability-level-assessment) </td>
+    </tr>
+    <tr>
+      <td>Income</td>
+      <td>
+        <table>
+          <tr><td>Low</td><td>7.2%</td></tr>
+          <tr><td>Medium</td><td>6.8%</td></tr>
+          <tr><td>High</td><td>6%</td></tr>
+        </table>
+      </td>    
+      <td>20%</td>
+      <td>Average household income. Reference: ![Socialinis-bustas-su-pervirsiais](https://github.com/SemiColon-SemiPro/hack4vilnius/assets/104051992/de46ff5a-d172-4787-a060-c4bf0d98eae3)</td>
+    </tr>
+    <tr>
+      <td>Number of elderly dependent in the family</td>
+      <td>
+        <table>
+          <tr><td>1<td>3.3%</td></td></tr>
+          <tr><td>2-3<td>3.3%</td></td></tr>
+          <tr><td>>3<td>3.4%</td></td></tr>
+        </table>
+      </td>    
+      <td>10%</td>
+      <td>Number of people > 65 who are unable to work.</td>
+    </tr>
+    <tr>
+      <td>Number of minor dependent in the family</td>
+      <td>
+        <table>
+          <tr><td><3<td>3.3%</td></td></tr>
+          <tr><td>3-5<td>3.3%</td></td></tr>
+          <tr><td>>5<td>3.4%</td></td></tr>
+        </table>
+      </td>    
+      <td>10%</td>
+      <td>Number of people < 18.</td>
+    </tr>
+    <tr>
+      <td>Young family</td>
+      <td></td>    
+      <td>7%</td>
+      <td>Family with people under 35, formed less than 3 years ago.</td>
+    </tr>
+    <tr>
+      <td>Time in queue</td>
+      <td>
+        <table>
+          <tr><td><3 months<td>0%</td></td></tr>
+          <tr><td><6 months<td>2.5%</td></td></tr>
+          <tr><td><9 months<td>2.5%</td></td></tr>
+          <tr><td><12 months<td>2.5%</td></td></tr>
+          <tr><td>>12 months<td>2.5%</td></td></tr>
+        </table>
+      </td>     
+      <td>10%</td>
+      <td>Score grows by time.</td>
+    </tr>
+    <tr>
+      <td>Current place of living</td>
+      <td>
+        <table>
+          <tr><td>Social shelter</td><td>10%</td></tr>
+          <tr><td>Owned property mq < 5m2/person</td><td>10%</td></tr>
+          <tr><td>Owned property mq < 7m2/person</td><td>6%</td></tr>
+          <tr><td>Owned property mq < 7m2/person</td><td>4%</td></tr>
+        </table>
+      </td>    
+      <td>10%</td>
+      <td>Description</td>
+    </tr>
+    <tr>
+      <td>Ex public servants</td>
+      <td></td>    
+      <td>8%</td>
+      <td>Ex public servants (teachers, doctors, veterans)</td>
+    </tr>
+    <tr>
+      <td>Social support not received</td>
+      <td></td>    
+      <td>5%</td>
+      <td>Already receiving other social subsidies</td>
+    </tr>
+    <tr>
+      <td>Single parents family</td>
+      <td></td>    
+      <td>5%</td>
+      <td>Families with one parent</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>    
+      <td>100%</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 ***
 
