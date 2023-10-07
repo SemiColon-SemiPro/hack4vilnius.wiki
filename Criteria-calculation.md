@@ -4,6 +4,7 @@
 1. Low: up to 33%
 2. Medium: up to 66%
 3. High: up to 99% 
+[LT Law reference](https://ndnt.lrv.lt/en/disability-level-assessment)
 
 #### Income (average of household)
 It cannot be above: 
