@@ -8,8 +8,10 @@ Examples:
 None
 ****
 Examples:
-> ```{
-	"applicantDetails": {
+> 
+```{
+{
+"applicantDetails": {
 		"personalNumber": "94u0943u5",
 		"firstName": "John",
 		"lastName": "Doe",
