@@ -24,7 +24,7 @@
       <td>Average disability level of the household. [Calculation reference](https://ndnt.lrv.lt/en/disability-level-assessment) </td>
     </tr>
     <tr>
-      <td>Income</td>
+      <td>Income *</td>
       <td>
         <table>
           <tr><td>Low</td><td>20%</td></tr>
