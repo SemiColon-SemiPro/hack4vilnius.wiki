@@ -9,20 +9,22 @@ None
 ****
 Examples:
 > 
-```{
+```
+
 {
-"applicantDetails": {
+	"applicantDetails": {
 		"personalNumber": "94u0943u5",
 		"firstName": "John",
 		"lastName": "Doe",
 		"email": "john.doe@example.com",
+        "dateOfBirth": "01/01/2000",
 		"phoneNumber": "+1234567890",
 		"disabilityLevel": 1,
 		"householdIncome": 5,
 		"sizeOfOccupiedProperty": 25.5,
 		"address": {
 			"city": "How",
-			"district": " deep",
+			"district": "deep",
 			"street": "is",
 			"houseNumber": "your",
 			"flatNumber": "love",
@@ -41,7 +43,7 @@ Examples:
 			{
 				"firstName": "Default Name",
 				"lastName": "Default Last Name",
-				"dateOfBirth": "01/01/2000"
+                "dateOfBirth": "01/01/2000"
 			}
 		]
 	},
@@ -50,6 +52,7 @@ Examples:
 		"tenantsOfSocialHousing": true
 	}
 }
+
 ```
 #### Request parameters
 <table>
