@@ -59,7 +59,7 @@
         </table>
       </td>    
       <td>10%</td>
-      <td>Number of people < 18.</td>
+      <td>Number of people < 18. (possibility for tracking disability/elder/etc in future)</td>
     </tr>
     <tr>
       <td>Young family </td>
