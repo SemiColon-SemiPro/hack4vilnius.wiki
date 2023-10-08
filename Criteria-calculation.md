@@ -122,7 +122,7 @@
 </table>
 * non-cumulative
 </br>
-***
+
 
 ## References:
 The applicant should:
