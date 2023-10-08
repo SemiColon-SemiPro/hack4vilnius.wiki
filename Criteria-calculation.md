@@ -82,7 +82,7 @@
       <td>Score grows by time.</td>
     </tr>
     <tr>
-      <td>Current place of living</td>
+      <td>Current place of living *</td>
       <td>
         <table>
           <tr><td>Social shelter</td><td>10%</td></tr>
@@ -92,7 +92,7 @@
         </table>
       </td>    
       <td>10%</td>
-      <td>Description</td>
+      <td>Applicants may have an increase in percentage for having little or no property.</td>
     </tr>
     <tr>
       <td>Ex public servants </td>
